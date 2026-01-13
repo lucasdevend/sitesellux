@@ -1,0 +1,584 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* VARIÁVEIS */
+:root {
+    --bg: #0b0b0e;
+    --bg-card: #141418;
+    --bg-card-hover: #1a1a20;
+    --primary: #fbad2f;
+    --primary-hover: #F97316;
+    --text: #ffffff;
+    --text-muted: #b3b3b3;
+    --border: #222;
+}
+
+/* BASE */
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background: radial-gradient(circle at top, #12121a, #07070a);
+    color: var(--text);
+    line-height: 1.5;
+}
+
+/* HEADER */
+.header {
+    padding: 24px;
+    border-bottom: 1px solid var(--border);
+    background: rgba(10, 10, 14, 0.7);
+    backdrop-filter: blur(6px);
+}
+
+.logo {
+    font-size: 1.2rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+/* HERO */
+.hero {
+    padding: 110px 20px 80px;
+    text-align: center;
+    max-width: 900px;
+    margin: auto;
+}
+
+.hero h1 {
+    font-size: clamp(2.2rem, 5vw, 3.2rem);
+    margin-bottom: 16px;
+    background: linear-gradient(90deg, #ffffff, #d8b9e0);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero p {
+    color: var(--text-muted);
+    font-size: 1.1rem;
+}
+
+/* PRODUTOS */
+.produtos {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 28px;
+    padding: 40px 20px 80px;
+}
+
+.produto {
+    background: linear-gradient(180deg, var(--bg-card), #0f0f14);
+    padding: 28px;
+    border-radius: 14px;
+    border: 1px solid var(--border);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+}
+
+.produto:hover {
+    transform: translateY(-6px);
+    background: var(--bg-card-hover);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.45);
+}
+
+.produto h2 {
+    font-size: 1.25rem;
+    margin-bottom: 10px;
+}
+
+.produto p {
+    color: var(--text-muted);
+    margin-bottom: 20px;
+}
+
+/* BOTÃO */
+.produto button {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(135deg, var(--primary), var(--primary-hover));
+    color: #fff;
+    font-weight: 500;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.produto button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(204, 97, 4, 0.375);
+}
+
+/* FOOTER */
+.footer {
+    text-align: center;
+    padding: 30px 20px;
+    color: var(--text-muted);
+    font-size: 0.85rem;
+    border-top: 1px solid var(--border);
+}
+
+
+/* saas */
+
+.cta {
+    margin-top: 24px;
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
+/* fim saas */
+
+/* planos */
+
+.preco {
+    font-size: 1.6rem;
+    font-weight: 600;
+    margin: 12px 0;
+    color: #fff;
+}
+
+.lista {
+    list-style: none;
+    margin-bottom: 20px;
+}
+
+.lista li {
+    color: var(--text-muted);
+    margin-bottom: 6px;
+}
+
+.destaque {
+    border: 2px solid var(--primary);
+    transform: scale(1.05);
+}
+
+
+/* fim planos */
+
+
+/* LOGIN */
+.login-container {
+    min-height: calc(100vh - 140px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+.login-box {
+    background: linear-gradient(180deg, var(--bg-card), #0f0f14);
+    border: 1px solid var(--border);
+    padding: 32px;
+    border-radius: 16px;
+    width: 100%;
+    max-width: 360px;
+    text-align: center;
+}
+
+.login-box h1 {
+    margin-bottom: 10px;
+}
+
+.login-box p {
+    color: var(--text-muted);
+    margin-bottom: 24px;
+}
+
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.login-form input {
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: #0c0c11;
+    color: #fff;
+}
+
+.login-form input:focus {
+    outline: none;
+    border-color: var(--primary);
+}
+
+.login-form button {
+    margin-top: 10px;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(135deg, var(--primary), var(--primary-hover));
+    color: #fff;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.login-links {
+    margin-top: 18px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.85rem;
+}
+
+.login-links a {
+    color: var(--text-muted);
+    text-decoration: none;
+}
+
+.login-links a:hover {
+    color: var(--primary);
+}
+
+
+/* fim login *?
+
+
+/* portfolios */
+
+.produto button {
+    width: fit-content;
+}
+
+
+/* fim port */
+
+/* contato */
+
+.contato {
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+.formulario {
+    width: 100%;
+    max-width: 400px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.formulario input,
+.formulario textarea {
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 0.9rem;
+}
+
+.formulario textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.formulario button {
+    margin-top: 10px;
+}
+
+
+/* header global */
+
+.header {
+    width: 100%;
+    background: #0f0f0f;
+    padding: 16px 24px;
+}
+
+.nav {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-weight: 700;
+    font-size: 1.2rem;
+    color: #fff;
+    text-decoration: none;
+}
+
+.menu {
+    list-style: none;
+    display: flex;
+    gap: 18px;
+}
+
+.menu a {
+    color: #ddd;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.menu a:hover {
+    color: #fff;
+}
+
+.menu .login a {
+    padding: 6px 12px;
+    border-radius: 6px;
+    background: #f58f23;
+    color: #fff;
+}
+
+/* fim header */
+
+/* footer */
+
+.footer {
+    background: #0f0f0f;
+    color: #ccc;
+    margin-top: 60px;
+}
+
+.footer-content {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 40px 24px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 32px;
+}
+
+.footer h3,
+.footer h4 {
+    color: #fff;
+    margin-bottom: 12px;
+}
+
+.footer p {
+    font-size: 0.85rem;
+    line-height: 1.5;
+}
+
+.footer-links ul {
+    list-style: none;
+}
+
+.footer-links li {
+    margin-bottom: 6px;
+}
+
+.footer-links a {
+    color: #ccc;
+    text-decoration: none;
+    font-size: 0.85rem;
+}
+
+.footer-links a:hover {
+    color: #fff;
+}
+
+.footer-cta button {
+    margin-top: 10px;
+}
+
+.footer-bottom {
+    border-top: 1px solid #222;
+    text-align: center;
+    padding: 14px;
+    font-size: 0.75rem;
+    color: #777;
+}
+
+/* =========================
+    CTA DO RODAPÉ (LARANJA)
+========================= */
+
+.footer-cta a button {
+    all: unset;
+    padding: 3px 23px;
+    border-radius: 999px;
+    background: linear-gradient(135deg, #ff9800, #f57c00);
+    color: #fff;
+    font-size: 0.95rem;
+    font-weight: 700;
+    cursor: pointer;
+    display: inline-block;
+    transition: all 0.25s ease;
+    margin-top: 10px;
+}
+
+.footer-cta a button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 28px rgba(255, 152, 0, 0.45);
+}
+
+
+/* footer fim */
+
+/* =========================
+    BOTÕES CTA (LARANJA)
+========================= */
+
+.cta a button {
+    all: unset;
+    padding: 3px 23px;
+    border-radius: 999px;
+    background: linear-gradient(135deg, #ff9800, #f57c00);
+    color: #fff;
+    font-size: 0.95rem;
+    font-weight: 700;
+    cursor: pointer;
+    display: inline-block;
+    transition: all 0.25s ease;
+}
+
+.cta a button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 28px rgba(255, 152, 0, 0.45);
+}
+
+
+/* =========================
+    CTA LARANJA - PORTFÓLIOS
+========================= */
+
+.cta-laranja {
+    all: unset;
+    padding: 3px 23px;
+    border-radius: 999px;
+    background: linear-gradient(135deg, #ff9800, #f57c00);
+    color: #fff;
+    font-size: 0.95rem;
+    font-weight: 700;
+    cursor: pointer;
+    display: inline-block;
+    transition: all 0.25s ease;
+    margin-top: 10px;
+}
+
+.cta-laranja:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 28px rgba(255, 152, 0, 0.45);
+}
+
+
+.cta-laranja {
+    text-align: center;
+}
+
+
+/* logo raposa */
+
+.logo {
+    display: flex;
+    align-items: center;
+    font-weight: 700;
+    font-size: 1.2rem;
+    color: #fff;
+    text-decoration: none;
+}
+
+.logo-img {
+    width: 50px; /* ajuste o tamanho conforme necessário */
+    height: auto;
+}
+
+/* fim logo */
+
+.preview-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 40px 0;
+}
+
+.preview-card {
+    width: 250px;
+    text-align: center;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.preview-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.preview-card p {
+    padding: 10px;
+    font-size: 0.9rem;
+}
+
+
+/* =========================
+    RESPONSIVO
+========================= */
+@media (max-width: 768px) {
+
+    /* =========================
+        Header
+    ======================== */
+    .header {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        padding: 15px 10px;
+        box-sizing: border-box;
+    }
+
+    .nav {
+        width: 100%;
+        display: flex;
+        flex-direction: column; /* empilha logo + menu */
+        align-items: center;
+        gap: 12px; /* espaço entre logo e menu */
+    }
+
+    /* Logo + mascote */
+    .logo {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.4rem;
+        font-weight: bold;
+        text-align: center;
+    }
+
+    .logo-img {
+        width: 36px;
+        height: auto;
+        margin-right: 10px;
+    }
+
+    /* Menu */
+    .menu {
+        display: flex;
+        flex-wrap: wrap; /* permite quebrar em 2 linhas se necessário */
+        justify-content: center;
+        gap: 8px;
+        padding: 0;
+        margin: 0;
+        list-style: none;
+        width: 100%;
+    }
+
+    .menu li {
+        flex: 1 1 auto; /* links crescem/encolhem */
+        min-width: 80px; /* evita links muito pequenos */
+        text-align: center;
+    }
+
+    .menu li a {
+        font-size: 0.95rem;
+        padding: 6px 12px;
+        display: block;
+        text-decoration: none;
+        color: var(--nav-link-color); /* mantém sua cor de link */
+    }
+
+    .menu li a:hover {
+        opacity: 0.8;
+    }
+}
+

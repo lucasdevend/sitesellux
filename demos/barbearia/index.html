@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Barbearia {NOME} | Agendamento</title>
+  <meta name="description" content="Agende seu corte, barba ou progressiva em poucos segundos." />
+  <link rel="stylesheet" href="../../../templates/barbearia/style.css">
+
+</head>
+<body>
+
+    <!-- topo da demo -->
+<div class="demo-badge">
+  🔎 Exemplo de site incluso no plano
+</div>
+
+  <header class="header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="brand-title">Nome da Empresa</div>
+        <div class="brand-sub">Agendamento rápido • {CIDADE}</div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Agende em 30 segundos</h1>
+      <p>Escolha o serviço, o dia e o horário. Depois é só enviar no WhatsApp.</p>
+    </section>
+
+    <section class="card">
+      <h2>Agendamento</h2>
+
+      <form id="formAgendamento" class="form">
+        <div class="grid">
+          <div class="field">
+            <label for="nome">Seu nome</label>
+            <input id="nome" name="nome" type="text" placeholder="Ex: João" required />
+          </div>
+
+          <div class="field">
+            <label for="servico">Serviço</label>
+            <select id="servico" name="servico" required>
+              <option value="" selected disabled>Selecione</option>
+              <option value="Corte">Corte</option>
+              <option value="Barba">Barba</option>
+              <option value="Corte + Barba">Corte + Barba</option>
+              <option value="Progressiva">Progressiva</option>
+              <option value="Sobrancelha">Sobrancelha</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="data">Dia</label>
+            <input id="data" name="data" type="date" required />
+            <small class="hint">Escolha o dia no calendário.</small>
+          </div>
+
+          <div class="field">
+            <label for="hora">Horário</label>
+            <select id="hora" name="hora" required>
+              <option value="" selected disabled>Selecione</option>
+            </select>
+            <small class="hint">Horários disponíveis do dia.</small>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="obs">Observações (opcional)</label>
+          <textarea id="obs" name="obs" rows="3" placeholder="Ex: Quero degradê baixo, sem risca."></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Enviar no WhatsApp</button>
+        <p class="note">
+          * O agendamento é confirmado após resposta no WhatsApp.
+        </p>
+      </form>
+    </section>
+
+    <section class="info">
+      <div class="info-box">
+        <strong>Endereço</strong>
+        <span>{RUA, NÚMERO - BAIRRO}</span>
+      </div>
+      <div class="info-box">
+        <strong>Horário</strong>
+        <span>Seg a Sáb • 09:00 às 18:00</span>
+      </div>
+      <div class="info-box">
+        <strong>Tempo médio</strong>
+        <span>30–45 min por serviço</span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© {ANO} {NOME DA BARBEARIA}</span>
+      <span class="muted">Feito por Sellux</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
